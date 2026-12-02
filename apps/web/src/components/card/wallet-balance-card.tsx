@@ -140,7 +140,7 @@ const WalletBalanceCard = () => {
       <span className={styles.walletBalanceCardLastUpdate}>
         {authUser?.walletUpdatedAt
           ? `Atualizado ${formatRelativeDate(new Date(authUser.walletUpdatedAt))}`
-          : "Atualizando informações..."}
+          : "Nenhuma transação recente"}
       </span>
     </Card>
   );
